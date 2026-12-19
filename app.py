@@ -646,6 +646,8 @@ numpy<2.0
 """
 
 out_dir = Path("/mnt/data/nexarag_app")
+from pathlib import Path
+out_dir = Path("/tmp/nexarag")
 out_dir.mkdir(parents=True, exist_ok=True)
 app_path = out_dir / "app.py"
 req_path = out_dir / "requirements.txt"
